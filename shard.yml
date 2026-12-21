@@ -1,0 +1,10 @@
+name: ara3739
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leap Years & Year Length Routine Coach — plans a gentle time routine for leap-year cycles: sessions, milestones, review time and a 4-week goal (ARA 3739, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3739:
+    main: src/main.cr
